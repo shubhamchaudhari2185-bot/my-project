@@ -109,7 +109,7 @@ const App = () => {
   };
 
   const REMOVEtOCART = (id) => {
-    const rmv = sold.filter((item) => item.id !== id);
+    const rmv = sold.filter((item) => item.id !== id);       
     setSold(rmv);
   };
 

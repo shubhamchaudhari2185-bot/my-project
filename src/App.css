@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color:wheat
+    
+
+}   
+
+.navbar{
+     justify-content: center;
+    display: flex; 
+    background-color:wheat;
+    align-items: center;
+    display: flex;
+    border-bottom: 7px solid goldenrod;
+    margin-top: 100px;
+
+    height: 70px;
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    font-weight: bold;
+    padding-right: 50px;
+    
+
+}
+.navbar a:hover{
+    color: goldenrod
+}
+.logo{
+    font-size: 30px;
+    color: white;
+    font-weight: bold;
+     /* padding-inline-end: 100px;  */
+    text-align: start;
+    margin-left: 20px;
+}               
+
+.sh{
+        margin-left: 20px;
+        }
+
+ .slide{
+    margin-top: 500px;
+ }       
+
+ .cards{
+    margin-bottom: 100px;
+ }
+
+  .min-h-screen{
+
+    background-size: cover;
+  }
+  .login-container{
+    background-color: black;
+  }  

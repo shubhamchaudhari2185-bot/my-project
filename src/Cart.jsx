@@ -39,7 +39,7 @@ const Cart = () => {
 
                 <div className="flex justify-between items-center mt-3">
 
-                  <span className="text-green-600 font-bold text-lg">
+                  <span className="text-green-600 font-bold text-lg">   
                     ₹{data.price}
                   </span>
 
